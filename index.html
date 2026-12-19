@@ -1,1 +1,46 @@
-Voeg inlogformulier toe aan startpagina
+<!doctype html>
+<html lang="nl">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>Inloggen</title>
+	</head>
+	<body>
+		<main>
+			<h1>Inloggen</h1>
+			<form action="/login" method="post">
+				<div>
+					<label for="email">E-mailadres</label>
+					<input
+						type="email"
+						id="email"
+						name="email"
+						autocomplete="username"
+						required
+					>
+				</div>
+
+				<div>
+					<label for="password">Wachtwoord</label>
+					<input
+						type="password"
+						id="password"
+						name="password"
+						autocomplete="current-password"
+						required
+					>
+				</div>
+
+				<div>
+					<input type="checkbox" id="remember" name="remember">
+					<label for="remember">Ingelogd blijven</label>
+				</div>
+
+				<button type="submit">Inloggen</button>
+			</form>
+
+			<p><a href="/wachtwoord-vergeten">Wachtwoord vergeten?</a></p>
+			<p>Nog geen account? <a href="/registreren">Account aanmaken</a></p>
+		</main>
+	</body>
+</html>
